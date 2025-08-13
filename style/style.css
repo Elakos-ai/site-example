@@ -1,0 +1,257 @@
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #121212; 
+    color: #ccc; 
+}
+
+
+header {
+    background-color: #1a1a1a; 
+    border-bottom: 1px solid #2a2a2a;
+}
+
+
+.header-center {
+    max-width: 1200px; 
+    margin: 0 auto;    
+    padding: 0 20px;   
+}
+
+.header-center h1,
+.header-center p {
+    text-align: left;  
+}
+
+
+.main-nav {
+    background-color: #1a1a1a;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.3);
+}
+
+.nav-wrap {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 10px 20px;
+}
+
+
+#header-logo {
+    display: flex;
+    align-items: center;
+}
+
+.header-logo-heart {
+    width: 32px;
+    height: 32px;
+    margin-right: 10px;
+}
+
+.header-logo-name a {
+    font-size: 1.2rem;
+    font-weight: bold;
+    color: #eee; 
+    text-decoration: none;
+}
+
+
+#header-navigation ul {
+    list-style: none;
+    display: flex;
+    margin: 0;
+    padding: 0;
+}
+
+#header-navigation li {
+    position: relative;
+}
+
+#header-navigation > ul > li {
+    margin: 0 15px;
+}
+
+#header-navigation a {
+    color: #ccc; 
+    text-decoration: none;
+    padding: 8px 0;
+    display: block;
+    font-weight: 500;
+    transition: color 0.2s ease;
+}
+
+#header-navigation a:hover {
+    color: #ff3366; 
+}
+
+
+#header-navigation li ul {
+    display: none;
+    position: absolute;
+    background-color: #1f1f1f;
+    border: 1px solid #2a2a2a;
+    min-width: 220px;
+    top: 100%;
+    left: 0;
+    padding: 10px 0;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.5);
+    z-index: 1000;
+}
+
+#header-navigation li:hover > ul {
+    display: block;
+}
+
+#header-navigation li ul a {
+    padding: 8px 15px;
+    font-size: 0.95rem;
+    color: #ccc;
+}
+
+#header-navigation li ul a:hover {
+    background-color: #2a2a2a;
+    color: #ff3366;
+}
+
+
+#header-search input {
+    padding: 6px 10px;
+    border-radius: 4px;
+    border: 1px solid #444;
+    background-color: #1f1f1f;
+    color: #eee;
+}
+
+
+.secondary-nav {
+    background-color: #161616;
+    border-top: 1px solid #2a2a2a;
+    font-size: 0.9rem;
+    color: #bbb;
+}
+
+.secondary-nav .nav-wrap {
+    display: flex;
+    flex-direction: column;
+    text-align: left;
+    justify-content: center;
+    align-items: center;
+    width: 500px;
+    height: 500px;
+}
+
+#subnav-title {
+    font-weight: 5000;
+    text-align: left;
+}
+
+#subnav-cta a {
+    color: #ff3366;
+    text-decoration: none;
+}
+
+#subnav-cta a:hover {
+    text-decoration: underline;
+}
+
+
+
+
+
+.burger {
+    display: none; 
+    flex-direction: column;
+    justify-content: center;
+    cursor: pointer;
+    width: 30px;
+    height: 25px;
+}
+
+.burger span {
+    height: 3px;
+    background: #ccc;
+    margin: 4px 0;
+    border-radius: 2px;
+    transition: all 0.3s ease;
+}
+
+
+
+
+.main-nav.open .burger span:nth-child(1) {
+    transform: rotate(45deg) translate(5px, 5px);
+}
+.main-nav.open .burger span:nth-child(2) {
+    opacity: 0;
+}
+.main-nav.open .burger span:nth-child(3) {
+    transform: rotate(-45deg) translate(6px, -6px);
+}
+#subnav-cta a {
+    display: inline-block;
+    padding: 10px 20px;
+    background-color: #ff3366; 
+    color: #ffffff;
+    text-decoration: none;
+    border-radius: 25px;
+    font-weight: bold;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+#subnav-cta a:hover {
+    background-color: #e62a5a; 
+    transform: translateY(-2px);
+}
+.cards-bg {
+    background-color: #d6d6d6;
+    padding: 60px 20px; 
+    width: 100vw; 
+    box-sizing: border-box;
+}
+
+.cards-wrap {
+    display: flex;
+    justify-content: space-between; 
+    flex-wrap: nowrap; 
+    gap: 20px; 
+    max-width: 1200px; 
+    margin: 0 auto;
+}
+
+.card {
+    flex: 1 1 0; 
+    max-width: 270px; 
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.card img {
+    width: 100%;
+    border-radius: 8px;
+    display: block;
+}
+
+.card-caption {
+    margin-top: 10px;
+    background-color: #ffffff; 
+    color: #000000;
+    width: 100%;
+    text-align: center;
+    padding: 10px;
+    border-radius: 0 0 8px 8px;
+    font-weight: bold;
+}
+
+
+.card img:hover {
+    transform: scale(1.05);
+    transition: transform 0.3s ease;
+}
+
+
+
+

@@ -1,0 +1,444 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Minimal Websmite Example</title> 
+     <link rel="icon" href="../img/0photo-icon.jpg" type="image/png">
+    <link rel="stylesheet" href="../style/style.css">
+    <link rel="stylesheet" href="../style/res.css">
+</head>
+<script>
+    document.addEventListener("DOMContentLoaded", () => {
+        const mainNav = document.querySelector(".main-nav");
+        const burger = document.querySelector(".burger");
+
+        burger.addEventListener("click", () => {
+            mainNav.classList.toggle("open");
+        });
+    });
+</script>
+
+<body>
+
+    <header>
+
+        <nav class="main-nav">
+
+            <div class="nav-wrap" id="nav-border-hack">
+
+                <div id="header-logo">
+                    <div class="header-logo-heart heart-opl">
+                        <a href="https://onepagelove.com" title="Go to the One Page Love home page">
+                            <svg viewBox="0 0 46.46 39.33">
+                                <defs>
+                                    <clipPath id="clip-path">
+                                        <path class="cls-1"
+                                            d="M44.78,14.85,29.18.74v0A14.47,14.47,0,0,0,22.59,6.6h0a.46.46,0,0,0,0,.08s0,0-.05-.08h0c-.55-.95-6-9.9-15.76-5.29C-2.84,5.83-1.65,18,6.8,26.09c7.76,7.42,13.93,12.61,15.73,13.24h0c1.8-.63,8-5.82,15.74-13.24a21.76,21.76,0,0,0,6.5-11.24Z">
+                                        </path>
+                                    </clipPath>
+                                </defs>
+                                <g id="Layer_2" data-name="Layer 2">
+                                    <g id="opl">
+                                        <path class="cls-1"
+                                            d="M44.78,14.85,29.18.74v0A14.47,14.47,0,0,0,22.59,6.6h0a.46.46,0,0,0,0,.08s0,0-.05-.08h0c-.55-.95-6-9.9-15.76-5.29C-2.84,5.83-1.65,18,6.8,26.09c7.76,7.42,13.93,12.61,15.73,13.24h0c1.8-.63,8-5.82,15.74-13.24a21.76,21.76,0,0,0,6.5-11.24Z">
+                                        </path>
+                                        <g class="cls-2">
+                                            <path class="cls-3"
+                                                d="M42.27,17.82c-7.52,0-13.33-5.27-13.33-13.65h2.69A10.66,10.66,0,0,0,42.27,14.82a10.8,10.8,0,0,0,3.27-.52l.92,2.85A13.6,13.6,0,0,1,42.27,17.82Z">
+                                            </path>
+                                        </g>
+                                        <path class="cls-4"
+                                            d="M29.18.74h0A12.7,12.7,0,0,0,28.9,3.3,12.11,12.11,0,0,0,44.78,14.85Z">
+                                        </path>
+                                    </g>
+                                </g>
+                            </svg>
+                        </a>
+                    </div>
+                    <div class="header-logo-name"><a href="https://onepagelove.com"
+                            title="Go to the One Page Love home page">One Page Love</a></div>
+                </div>
+
+                <div id="header-navigation">
+                    <ul>
+
+                        <li class="nav-mobile"><a href="#" class="nav-parent">Menu ↓</a>
+                            <ul>
+                                <li><a href="https://onepagelove.com"><i>🏠</i> Home</a></li>
+                                <li><a href="https://onepagelove.com/about"><i>ℹ️</i> Info &amp; Contact</a></li>
+                                <li><a href="https://onepagelove.com/letter"><i>📬</i> Newsletter</a></li>
+                                <li><a href="https://onepagelove.com/articles"><i>📚</i> Learn</a></li>
+                                <li><a href="https://onepagelove.com/inspiration"><i>💫</i> Inspiration</a></li>
+                                <li><a href="https://onepagelove.com/templates"><i>🏗</i> Templates</a></li>
+                            </ul>
+                        </li>
+
+                        <li class="nav-inspiration"><a href="https://onepagelove.com/inspiration"
+                                title="One Page website inspiration gallery" class="nav-parent"><b>Inspiration</b></a>
+                            <ul>
+                                <li><a href="https://onepagelove.com/inspiration"
+                                        title="Browse Unique One Page Website Templates"><i>🗂</i> Browse All</a></li>
+                                <li><a href="https://onepagelove.com/letter"
+                                        title="Subscribe to our weekly Love Letter"><i>📬</i> Newsletter</a></li>
+                                <li><a href="https://onepagelove.com/submit"
+                                        title="Submit unique One Page websites"><i>💌</i> Submit</a></li>
+
+                                <li class="nav-no-link"><a href="#">Built with:</a></li>
+                                <li class="nav-no-link"><a href="#">&nbsp;</a></li>
+                                <li class="nav-no-link"><a href="#">&nbsp;</a></li>
+                                <li><a href="https://onepagelove.com/tag/webflow"
+                                        title="Unique websites built with Webflow"><i class="nav-svg nav-webflow"></i>
+                                        Webflow</a></li>
+                                <li><a href="https://onepagelove.com/tag/squarespace"
+                                        title="Unique websites built with Squarespace"><i class="nav-svg nav-sqsp"></i>
+                                        Squarespace</a></li>
+                                <li><a href="https://onepagelove.com/tag/framer"
+                                        title="Unique websites built with Framer"><i class="nav-svg nav-framer"></i>
+                                        Framer</a></li>
+                                <li><a href="https://onepagelove.com/tag/carrd"
+                                        title="Unique websites built with Carrd"><i class="nav-svg nav-carrd"></i>
+                                        Carrd</a></li>
+                                <li><a href="https://onepagelove.com/tag/elementor"
+                                        title="Unique websites built with Elementor"><i
+                                            class="nav-svg nav-elementor"></i> Elementor</a></li>
+                                <li><a href="https://onepagelove.com/tag/wix" title="Unique websites built with Wix"><i
+                                            class="nav-svg nav-wix"></i> Wix</a></li>
+                                <li><a href="https://onepagelove.com/tag/shopify"
+                                        title="Unique websites built with Shopify"><i class="nav-svg nav-shopify"></i>
+                                        Shopify</a></li>
+                                <li><a href="https://onepagelove.com/tag/readymag"
+                                        title="Unique websites built with Readymag"><i class="nav-svg nav-readymag"></i>
+                                        Readymag</a></li>
+                                <li><a href="https://onepagelove.com/tag/wordpress"
+                                        title="Unique websites built with WordPress"><i
+                                            class="nav-svg nav-wordpress"></i> WordPress</a></li>
+                                <li><a href="https://onepagelove.com/tag/figma-sites"
+                                        title="Unique websites built with Figma Sites"><i class="nav-svg nav-figma"></i>
+                                        Figma Sites</a></li>
+                                <li class="nav-no-link"><a href="#">&nbsp;</a></li>
+                                <li class="nav-no-link"><a href="#">&nbsp;</a></li>
+
+                                <li class="nav-no-link"><a href="#">Browse by Category</a></li>
+                                <li class="nav-no-link"><a href="#">&nbsp;</a></li>
+                                <li class="nav-no-link"><a href="#">&nbsp;</a></li>
+                                <li><a href="https://onepagelove.com/inspiration/accommodation"><i>🏠</i>
+                                        Accommodation</a></li>
+                                <li><a href="https://onepagelove.com/inspiration/announcement"><i>📢</i>
+                                        Announcement</a></li>
+                                <li><a href="https://onepagelove.com/inspiration/annual-report"><i>🗓</i> Annual
+                                        Report</a></li>
+                                <li><a href="https://onepagelove.com/inspiration/app"><i>📱</i> App</a></li>
+                                <li><a href="https://onepagelove.com/inspiration/case-study"><i>📖</i> Case Study</a>
+                                </li>
+                                <li><a href="https://onepagelove.com/inspiration/competition"><i>📬</i> Competition</a>
+                                </li>
+                                <li><a href="https://onepagelove.com/inspiration/event"><i>📅</i> Event</a></li>
+                                <li><a href="https://onepagelove.com/inspiration/experimental"><i>🔮</i>
+                                        Experimental</a></li>
+                                <li><a href="https://onepagelove.com/inspiration/finance"><i>💵</i> Finance</a></li>
+                                <li><a href="https://onepagelove.com/inspiration/game"><i>🕹</i> Game</a></li>
+                                <li><a href="https://onepagelove.com/inspiration/informational"><i>ℹ️</i>
+                                        Informational</a></li>
+                                <li><a href="https://onepagelove.com/inspiration/landing-page"><i>📃</i> Landing
+                                        Page</a></li>
+                                <li><a href="https://onepagelove.com/inspiration/launching-soon"><i>⏰</i> Launching
+                                        Soon</a></li>
+                                <li><a href="https://onepagelove.com/inspiration/long-form-journalism"><i>📰</i> Long
+                                        Journalism</a></li>
+                                <li><a href="https://onepagelove.com/inspiration/movie"><i>🎬</i> Movie</a></li>
+                                <li><a href="https://onepagelove.com/inspiration/music-related"><i>🎸</i> Music
+                                        Related</a></li>
+                                <li><a href="https://onepagelove.com/inspiration/newsletters"><i>💌</i> Newsletters</a>
+                                </li>
+                                <li><a href="https://onepagelove.com/inspiration/non-profit"><i>🌱</i> Non Profit</a>
+                                </li>
+                                <li><a href="https://onepagelove.com/inspiration/personal"><i>👩&zwj;🎤</i> Personal</a>
+                                </li>
+                                <li><a href="https://onepagelove.com/inspiration/photography"><i>📸</i> Photography</a>
+                                </li>
+                                <li><a href="https://onepagelove.com/inspiration/portfolio"><i>🖌</i> Portfolio</a></li>
+                                <li><a href="https://onepagelove.com/inspiration/product"><i>🖥</i> Product: Digital</a>
+                                </li>
+                                <li><a href="https://onepagelove.com/inspiration/product-physical"><i>📦</i> Product:
+                                        Physical</a></li>
+                                <li><a href="https://onepagelove.com/inspiration/restaurant"><i>🍽</i> Restaurant</a>
+                                </li>
+                                <li><a href="https://onepagelove.com/inspiration/resume"><i>📄</i> Résumé</a></li>
+                                <li><a href="https://onepagelove.com/inspiration/service"><i>🛠</i> Service</a></li>
+                                <li><a href="https://onepagelove.com/inspiration/single-serving"><i>👆</i> Single
+                                        Serving</a></li>
+                                <li><a href="https://onepagelove.com/inspiration/sport"><i>⚽️</i> Sport</a></li>
+                                <li><a href="https://onepagelove.com/inspiration/startup"><i>🏗</i> Startup</a></li>
+                                <li><a href="https://onepagelove.com/inspiration/wedding"><i>🌸</i> Wedding</a></li>
+                            </ul>
+                        </li>
+
+                        <li class="nav-templates"><a href="https://onepagelove.com/templates"
+                                title="Find One Page website templates" class="nav-parent"><b>Templates</b></a>
+
+                            <ul>
+
+                                <li><a href="https://onepagelove.com/templates"
+                                        title="Browse One Page Website Templates"><i>🗂</i> Browse All</a></li>
+                                <li><a href="https://onepagelove.com/letter"
+                                        title="Subscribe to our weekly Love Letter"><i>📬</i> Newsletter</a></li>
+                                <li><a href="https://onepagelove.com/templates/free-templates"
+                                        title="Free One Page Website Templates and Themes"><i>🎁</i> Free Templates</a>
+                                </li>
+
+                                <li class="nav-no-link"><a href="#">Browse by Builder</a></li>
+                                <li class="nav-no-link"><a href="#">&nbsp;</a></li>
+                                <li class="nav-no-link"><a href="#">&nbsp;</a></li>
+                                <li><a href="https://onepagelove.com/templates/webflow-templates"
+                                        title="Webflow website builder"><i class="nav-svg nav-webflow"></i> Webflow</a>
+                                </li>
+                                <li><a href="https://onepagelove.com/templates/squarespace-templates"
+                                        title="Squarespace website builder"><i class="nav-svg nav-sqsp"></i>
+                                        Squarespace</a></li>
+                                <li><a href="https://onepagelove.com/templates/carrd-templates"
+                                        title="Carrd website builder"><i class="nav-svg nav-carrd"></i> Carrd</a></li>
+                                <li><a href="https://onepagelove.com/templates/framer-templates"
+                                        title="Framer website builder"><i class="nav-svg nav-framer"></i> Framer</a>
+                                </li>
+                                <li><a href="https://onepagelove.com/templates/wix-templates"
+                                        title="Wix website builder"><i class="nav-svg nav-wix"></i> Wix</a></li>
+                                <li><a href="https://onepagelove.com/templates/shopify-themes"
+                                        title="One Page Shopify Themes"><i class="nav-svg nav-shopify"></i> Shopify</a>
+                                </li>
+
+
+                                <li class="nav-no-link"><a href="#">Browse by Platform</a></li>
+                                <li class="nav-no-link"><a href="#">&nbsp;</a></li>
+                                <li class="nav-no-link"><a href="#">&nbsp;</a></li>
+                                <li><a href="https://onepagelove.com/templates/bootstrap-framework"
+                                        title="One Page templates using the powerful Bootstrap Framework."><i
+                                            class="nav-svg nav-bootstrap"></i> Bootstrap</a></li>
+                                <li><a href="https://onepagelove.com/templates/elementor-templates"
+                                        title="Free Elementor Landing Pages"><i class="nav-svg nav-elementor"></i>
+                                        Elementor</a></li>
+                                <li><a href="https://onepagelove.com/templates/figma-sites-templates"
+                                        title="Figma Sites Landing Page Templates"><i class="nav-svg nav-figma"></i>
+                                        Figma Sites</a></li>
+                                <li><a href="https://onepagelove.com/templates/figma-templates"
+                                        title="Figma Design Landing Page Templates"><i class="nav-svg nav-figma"></i>
+                                        Figma Design</a></li>
+                                <li><a href="https://onepagelove.com/templates/html-templates"
+                                        title="One Page HTML website templates"><i>⚙️</i> HTML Templates</a></li>
+                                <li><a href="https://onepagelove.com/templates/hubspot-templates"
+                                        title="One Page Hubspot templates"><i class="nav-svg nav-hubspot"></i>
+                                        HubSpot</a></li>
+                                <li><a href="https://onepagelove.com/templates/next-js-templates"
+                                        title="One Page Next.js templates"><i class="nav-svg nav-nextjs"></i>
+                                        Next.js</a></li>
+                                <li><a href="https://onepagelove.com/templates/tailwind-templates"
+                                        title="Tailwind CSS website templates"><i class="nav-svg nav-tailwind"></i>
+                                        Tailwind CSS</a></li>
+                                <li><a href="https://onepagelove.com/templates/wordpress-themes"
+                                        title="One Page WordPress Themes"><i class="nav-svg nav-wordpress"></i>
+                                        WordPress</a></li>
+
+                                <li class="nav-no-link"><a href="#">Browse by Category</a></li>
+                                <li class="nav-no-link"><a href="#">&nbsp;</a></li>
+                                <li class="nav-no-link"><a href="#">&nbsp;</a></li>
+                                <li><a href="https://onepagelove.com/templates/app-templates"
+                                        title="One Page App Templates and Themes to create a slick online presence for your app or digital product."><i>📱</i>
+                                        App</a></li>
+                                <li><a href="https://onepagelove.com/templates/e-commerce-templates"
+                                        title="One Page E-commerce Templates and Themes to create a slick one pager for your products."><i>🛒</i>
+                                        E-commerce</a></li>
+                                <li><a href="https://onepagelove.com/templates/event-templates"
+                                        title="One Page Event Templates and Themes to get your upcoming conference or occasion a slick online presence."><i>📅</i>
+                                        Events</a></li>
+                                <li><a href="https://onepagelove.com/templates/landing-page-templates"
+                                        title="One Page Landing Page Templates and Themes to create the perfect online presence for your business or digital product."><i>📃</i>
+                                        Landing Pages</a></li>
+                                <li><a href="https://onepagelove.com/templates/launching-soon-templates"
+                                        title="One Page Launching Soon Templates and Themes to create the perfect teaser for your upcoming idea, business or product."><i>⏰</i>
+                                        Launching Soon</a></li>
+                                <li><a href="https://onepagelove.com/templates/multipurpose"
+                                        title="Multipurpose One Page Template and Themes catering for several industries. "><i>🛠</i>
+                                        Multipurpose</a></li>
+                                <li><a href="https://onepagelove.com/templates/music-related-templates"
+                                        title="One Page Music Related Templates and Themes to create the perfect website for your fans. "><i>🎸</i>
+                                        Music Related</a></li>
+                                <li><a href="https://onepagelove.com/templates/personal-templates"
+                                        title="One Page Personal Templates and Themes to create a slick online presence for yourself. "><i>👩&zwj;🎤</i>
+                                        Personal</a></li>
+                                <li><a href="https://onepagelove.com/templates/photography-templates"
+                                        title="One Page Photography Templates and Themes to create a rich online one page portfolio that does justice to your photography."><i>📸</i>
+                                        Photography</a></li>
+                                <li><a href="https://onepagelove.com/templates/portfolio-templates"
+                                        title="One Page Portfolio Templates and Themes to create a beautiful online presence for your work. One page is all you need:)"><i>🖌</i>
+                                        Portfolio</a></li>
+                                <li><a href="https://onepagelove.com/templates/restaurant-templates"
+                                        title="One Page Restaurant Templates and Themes to create the ideal online presence for your restaurant or coffee shop."><i>🍽</i>
+                                        Restaurant</a></li>
+                                <li><a href="https://onepagelove.com/templates/resume-templates"
+                                        title="Résumé One Page Templates and Curriculum Vitae One Page Templates to help you create a slick biography and digital work history for your potential new employer."><i>📄</i>
+                                        Résumé/CV</a></li>
+                                <li><a href="https://onepagelove.com/templates/ui-kit"
+                                        title="Landing Page UI Kits"><i>📑</i> UI Kits</a></li>
+                                <li><a href="https://onepagelove.com/templates/wedding-templates"
+                                        title="One Page Wedding Templates and Themes to create the perfect invitation for the special day."><i>🌸</i>
+                                        Wedding</a></li>
+                                <li><a href="https://onepagelove.com/templates/no-code"
+                                        title="No-Code Landing Page Templates"><i>🚫</i> No-Code</a></li>
+
+                            </ul>
+                        </li>
+
+                        <li class="nav-resources"><a href="https://onepagelove.com/articles"
+                                title="Learn how to build great Landing Pages" class="nav-parent"><b>Resources</b></a>
+                            <ul>
+                                <li class="nav-no-link"><a href="#">Our Products + Services</a></li>
+                                <li><a href="https://showthem.com" target="_blank"><i>🎞️</i> Landing Page Course</a>
+                                </li>
+                                <li><a href="https://showthem.com/audit" target="_blank"><i>💬</i> Landing Page
+                                        Feedback</a></li>
+                                <li><a href="https://landingpagehottips.com" target="_blank"><i>📘</i> Landing Page Hot
+                                        Tips Ebook</a></li>
+
+                                <li class="nav-no-link"><a href="#">Learning</a></li>
+                                <li><a href="https://onepagelove.com/articles"><i>📖</i> Landing Page Articles</a></li>
+                                <li><a href="https://onepagelove.com/articles/round-ups"><i>🌈</i> Landing Page
+                                        Trends</a></li>
+                                <li><a href="https://onepagelove.com/articles/tutorials"><i>✍️</i> Landing Page
+                                        Tutorials</a></li>
+                                <li><a href="https://onepagelove.com/articles/interviews"><i>🎙️</i> Designer/Dev
+                                        Interviews</a></li>
+
+                                <li class="nav-no-link"><a href="#">Archive</a></li>
+                                <li><a href="https://onepagelove.com/typefaces"><i>📊</i> Popular Typefaces</a></li>
+                                <li><a href="https://onepagelove.com/squarespace"><i class="nav-svg nav-sqsp"></i>
+                                        Squarespace Resources</a></li>
+                                <li><a href="https://onepagelove.com/templates/free-landing-page-templates"><i>🏗</i>
+                                        Free Landing Page Templates</a></li>
+                            </ul>
+                        </li>
+
+                        <li class="nav-info"><a href="https://onepagelove.com/about" class="nav-parent"><b>Info</b></a>
+                            <ul>
+                                <li><a href="https://onepagelove.com/about"><i>ℹ️</i> About</a></li>
+                                <li><a href="https://onepagelove.com/submit"><i>💌</i> Submit</a></li>
+                                <li><a href="https://onepagelove.com/letter"><i>📬</i> Newsletter</a></li>
+                                <li><a href="https://onepagelove.com/go/presskit" target="_blank"><i>📦</i> Presskit</a>
+                                </li>
+
+                                <li class="nav-no-link"><a href="#">Subscribe</a></li>
+                                <li class="nav-no-link"><a href="#">&nbsp;</a></li>
+                                <li><a href="https://onepagelove.com/feed"><i>🗞</i> RSS Feed</a></li>
+                                <li><a href="https://onepagelove.com/go/pinterest"><i>📌</i> Pinterest</a></li>
+                                <li><a href="https://onepagelove.com/go/twitter"><i>💬</i> Twitter</a></li>
+                                <li><a href="https://onepagelove.com/go/instagram"><i>📸</i> Instagram</a></li>
+                                <li><a href="https://onepagelove.com/go/youtube"><i>🎞</i> YouTube</a></li>
+                                <li><a href="https://onepagelove.com/letter"><i>📬</i> Newsletter</a></li>
+
+                            </ul>
+                        </li>
+
+                        <li class="nav-hire"><a href="https://onepagelove.com/hire"
+                                title="Find talent to help with your websites" class="nav-parent"><b>Hire</b></a>
+                            <ul>
+                                <li><a href="https://onepagelove.com/hire"><i>🔍</i> Browse all talent</a></li>
+
+                                <li class="nav-no-link"><a href="#">Filter Type</a></li>
+                                <li><a href="https://onepagelove.com/hire?design=on"><i>🖌️</i> Design help</a></li>
+                                <li><a href="https://onepagelove.com/hire?development=on"><i>🏗️</i> Development
+                                        help</a></li>
+                                <li><a href="https://onepagelove.com/hire?copywriting=on"><i>✍️</i> Copywriting help</a>
+                                </li>
+                                <li><a href="https://onepagelove.com/hire?branding=on"><i>✨</i> Branding help</a></li>
+
+                                <li class="nav-no-link"><a href="#">Filter Platform</a></li>
+                                <li class="nav-sponsor-wf"><a href="https://onepagelove.com/hire-webflow"><i
+                                            class="nav-svg nav-webflow"></i> Webflow development</a></li>
+                                <li><a href="https://onepagelove.com/hire?framer=on"><i class="nav-svg nav-framer"></i>
+                                        Framer development</a></li>
+                                <li><a href="https://onepagelove.com/hire?squarespace=on"><i
+                                            class="nav-svg nav-sqsp"></i> Squarespace development</a></li>
+
+
+                            </ul>
+                        </li>
+
+                        <li class="nav-wf"><a href="https://onepagelove.com/go/webflow-nav"
+                                title="Build a One Pager online" class="nav-parent"><b>Build a One Pager</b></a>
+                            <ul>
+                                <li class="nav-no-link"><a href="#">We recommend Webflow &lt;3</a></li>
+                                <li class="nav-sponsor-wf"><a href="https://onepagelove.com/go/webflow-nav"
+                                        target="_blank"><i class="nav-svg nav-webflow"></i> Build it in Webflow</a></li>
+                                <li class="nav-sponsor-wf"><a
+                                        href="https://onepagelove.com/templates/webflow-templates"><i
+                                            class="nav-svg nav-webflow"></i> Webflow Templates</a></li>
+                                <li class="nav-sponsor-wf"><a href="https://onepagelove.com/go/webflow-uni"
+                                        target="_blank"><i class="nav-svg nav-webflow"></i> Webflow Tutorials</a></li>
+                            </ul>
+                        </li>
+
+                    </ul>
+                </div>
+
+                <div id="header-search">
+                    <form role="search" method="get" class="search-form" action="/">
+                        <div>
+                            <input type="search" class="search-field algolia-modal-open" placeholder="Search">
+                        </div>
+                    </form>
+                </div>
+
+            </div>
+
+        </nav>
+
+        <nav class="secondary-nav">
+
+            <div class="nav-wrap">
+
+                <div id="subnav-title">
+
+                </div>
+
+                <div class="header-center">
+                    <h1>Minimal Website Examples</h1>
+                    <p>A curated collection of 900 minimal websites for inspiration and references. Each review includes
+                        a full screenshot of the website design along with noteworthy features.</p>
+                        <br> 
+                    <div id="subnav-cta">
+                        <a href="https://onepagelove.com/letter" target="_blank">Inspiration Newsletter →</a>
+                    </div>
+                </div>
+
+            </div>
+
+        </nav>
+
+    </header>
+   <section class="cards-section">
+  <div class="cards-bg">
+    <div class="cards-wrap">
+      <div class="card">
+        <img src="../img/1photo.jpg" alt="Designwork">
+        <div class="card-caption">Designwork</div>
+      </div>
+      <div class="card">
+        <img src="../img/2photo.jpg" alt="Queue">
+        <div class="card-caption">Queue</div>
+      </div>
+      <div class="card">
+        <img src="../img/3photo.jpg" alt="Webflow Conf">
+        <div class="card-caption">Discover the future of the web at Webflow Conf - register free</div>
+      </div>
+      <div class="card">
+        <img src="../img/4photo.jpg" alt="Monotype">
+        <div class="card-caption">Monotype</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+</body>
+
+</html>
